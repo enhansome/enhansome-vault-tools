@@ -160,8 +160,8 @@
             "id": 223704264,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-14T13:02:20Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-21T13:02:35Z",
+            "open_issues": 9,
             "owner": "martinbaillie",
             "repo": "vault-plugin-secrets-github",
             "stars": 330,
@@ -806,7 +806,7 @@
             "open_issues": 19,
             "owner": "ricoberger",
             "repo": "vault-secrets-operator",
-            "stars": 688,
+            "stars": 689,
             "topics": [
               "crd",
               "gitops",
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T12:06:20.555Z",
+    "last_updated": "2026-11-22T12:16:58.672Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
