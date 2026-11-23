@@ -366,7 +366,7 @@
             "open_issues": 53,
             "owner": "tellerops",
             "repo": "teller",
-            "stars": 3238,
+            "stars": 3239,
             "topics": [
               "aws",
               "hashicorp",
@@ -669,8 +669,8 @@
             "id": 130797787,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-19T04:58:09Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-23T09:08:57Z",
+            "open_issues": 2,
             "owner": "lingrino",
             "repo": "vaku",
             "stars": 162,
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T12:16:58.672Z",
+    "last_updated": "2026-11-23T14:01:14.978Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
