@@ -669,8 +669,8 @@
             "id": 130797787,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-23T09:08:57Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-23T17:31:32Z",
+            "open_issues": 1,
             "owner": "lingrino",
             "repo": "vaku",
             "stars": 162,
@@ -947,7 +947,7 @@
           "description": "Authenticate services to @hashicorp Vault via the Kubernetes auth method.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Authenticate services to @hashicorp Vault via the Kubernetes auth method",
             "homepage": null,
             "id": 159191255,
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T14:01:14.978Z",
+    "last_updated": "2026-11-24T14:33:24.649Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
