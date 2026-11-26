@@ -49,7 +49,7 @@
             "open_issues": 50,
             "owner": "djenriquez",
             "repo": "vault-ui",
-            "stars": 1310,
+            "stars": 1309,
             "topics": [
               "devops",
               "docker",
@@ -136,7 +136,7 @@
             "open_issues": 4,
             "owner": "sethvargo",
             "repo": "vault-secrets-gen",
-            "stars": 338,
+            "stars": 337,
             "topics": [
               "diceware",
               "password",
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T13:53:32.364Z",
+    "last_updated": "2026-11-26T13:31:54.953Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
@@ -1181,7 +1181,7 @@
       "open_issues": 2,
       "owner": "gites",
       "repo": "awesome-vault-tools",
-      "stars": 317,
+      "stars": 316,
       "topics": [
         "awesome",
         "awesome-list",
