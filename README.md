@@ -13,7 +13,7 @@ Awesome tools around HashiCorp Vault
 # Plugins
 
 * <https://github.com/sethvargo/vault-secrets-gen> ⚠️ Archived - A Vault secrets plugin for generating high entropy passwords and passphrases.
-* <https://github.com/martinbaillie/vault-plugin-secrets-github> ⭐ 330 | 🐛 9 | 🌐 Go | 📅 2026-11-21 - A Vault secrets plugin for creating ephemeral, finely-scoped GitHub access tokens.
+* <https://github.com/martinbaillie/vault-plugin-secrets-github> ⭐ 331 | 🐛 9 | 🌐 Go | 📅 2026-11-21 - A Vault secrets plugin for creating ephemeral, finely-scoped GitHub access tokens.
 * <https://github.com/sethvargo/vault-auth-slack> ⚠️ Archived - The Vault Auth Slack method is a Vault auth method plugin for authenticating users via Slack. The plugin can run in multiple different "modes" depending on your desired user workflow and risk tolerance. This is both a real custom Vault auth method, and an example of how to build, install, and maintain your own Vault auth plugin.
 * <https://github.com/fcantournet/kubernetes-flexvolume-vault-plugin> ⭐ 15 | 🐛 0 | 🌐 Go | 📅 2019-06-10 - A kubernetes flexvolume plugin that injects vault tokens at pod creation
 * <https://github.com/idcmp/vault-plugin-secrets-webhook> ⭐ 14 | 🐛 1 | 🌐 Go | 📅 2018-06-17 - Use Vault ACLs to control access to other REST APIs.
@@ -66,11 +66,11 @@ Awesome tools around HashiCorp Vault
 
 * <https://github.com/channable/vaultenv> ⭐ 465 | 🐛 18 | 🌐 Haskell | 📅 2026-09-22 - Launch processes with Vault secrets in the environment.
 * <https://github.com/asteris-llc/vaultfs> ⭐ 131 | 🐛 6 | 🌐 Go | 📅 2016-11-29 - VaultFS mounts arbitrary Vault prefixes in a FUSE filesystem. It also provides a Docker volume plugin to the do the same for your containers.
-* <https://github.com/joemiller/vault-token-helper> ⭐ 117 | 🐛 17 | 🌐 Go | 📅 2023-04-05 - Vault Token Helper for macOS, Linux and Windows with support for secure token storage and multiple Vault instances
+* <https://github.com/joemiller/vault-token-helper> ⭐ 118 | 🐛 17 | 🌐 Go | 📅 2023-04-05 - Vault Token Helper for macOS, Linux and Windows with support for secure token storage and multiple Vault instances
 * <https://github.com/gites/vault-cert-helper> ⭐ 5 | 🐛 0 | 🌐 Go | 📅 2019-01-13 -
   Vault-cert-helper is a simple tool intended to help you provision certificates from on-premises Vault to services running in AWS and GCE (or any other S3 compatible cloud).
 * <https://github.com/SorsOps/vault-env> - A config based token retrieval system
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._

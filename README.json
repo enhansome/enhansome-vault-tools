@@ -78,7 +78,7 @@
             "open_issues": 11,
             "owner": "adobe",
             "repo": "cryptr",
-            "stars": 507,
+            "stars": 506,
             "topics": [
               "gui",
               "hashicorp",
@@ -164,7 +164,7 @@
             "open_issues": 9,
             "owner": "martinbaillie",
             "repo": "vault-plugin-secrets-github",
-            "stars": 330,
+            "stars": 331,
             "topics": [
               "github",
               "github-apps",
@@ -1119,7 +1119,7 @@
             "open_issues": 17,
             "owner": "joemiller",
             "repo": "vault-token-helper",
-            "stars": 117,
+            "stars": 118,
             "topics": [
               "credentials",
               "hashicorp-vault",
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T13:31:54.953Z",
+    "last_updated": "2026-11-27T13:29:19.289Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
