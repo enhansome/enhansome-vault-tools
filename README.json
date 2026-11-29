@@ -136,7 +136,7 @@
             "open_issues": 4,
             "owner": "sethvargo",
             "repo": "vault-secrets-gen",
-            "stars": 338,
+            "stars": 339,
             "topics": [
               "diceware",
               "password",
@@ -160,7 +160,7 @@
             "id": 223704264,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-21T13:02:35Z",
+            "last_commit": "2026-11-28T13:02:29Z",
             "open_issues": 9,
             "owner": "martinbaillie",
             "repo": "vault-plugin-secrets-github",
@@ -802,8 +802,8 @@
             "id": 204312226,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-14T03:47:37Z",
-            "open_issues": 19,
+            "last_commit": "2026-11-29T08:16:46Z",
+            "open_issues": 15,
             "owner": "ricoberger",
             "repo": "vault-secrets-operator",
             "stars": 689,
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:42:25.087Z",
+    "last_updated": "2026-11-29T12:56:37.619Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
