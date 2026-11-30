@@ -366,7 +366,7 @@
             "open_issues": 53,
             "owner": "tellerops",
             "repo": "teller",
-            "stars": 3238,
+            "stars": 3239,
             "topics": [
               "aws",
               "hashicorp",
@@ -395,7 +395,7 @@
             "open_issues": 19,
             "owner": "egen",
             "repo": "safe",
-            "stars": 422,
+            "stars": 421,
             "topics": []
           },
           "first_seen": "2026-08-28T15:54:29.546Z"
@@ -560,6 +560,33 @@
         },
         {
           "node_type": "item",
+          "title": "martinbaillie/vaultsign",
+          "description": "Sign and verify commits and tags using Vault.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Sign/verify git commits using HashiCorp Vault.",
+            "homepage": "https://martin.baillie.id/wrote/git-signature-operations-via-hashicorp-vault/",
+            "id": 300814624,
+            "language": "Rust",
+            "license": null,
+            "last_commit": "2023-03-11T14:06:42Z",
+            "open_issues": 12,
+            "owner": "martinbaillie",
+            "repo": "vaultsign",
+            "stars": 31,
+            "topics": [
+              "git",
+              "gpg",
+              "hashicorp",
+              "supplychain",
+              "vault"
+            ]
+          },
+          "first_seen": "2026-08-28T15:54:29.546Z"
+        },
+        {
+          "node_type": "item",
           "title": "UKHomeOffice/vaultctl",
           "description": "Vaultctl is a command line utilty for provisioning a Hashicorp's Vault from configuration files. Essentially it was written so we could source control our users, policies, backends and secrets, synchronize the vault against them and rebuild on-demand if required.",
           "children": [],
@@ -576,33 +603,6 @@
             "repo": "vaultctl",
             "stars": 30,
             "topics": []
-          },
-          "first_seen": "2026-08-28T15:54:29.546Z"
-        },
-        {
-          "node_type": "item",
-          "title": "martinbaillie/vaultsign",
-          "description": "Sign and verify commits and tags using Vault.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Sign/verify git commits using HashiCorp Vault.",
-            "homepage": "https://martin.baillie.id/wrote/git-signature-operations-via-hashicorp-vault/",
-            "id": 300814624,
-            "language": "Rust",
-            "license": null,
-            "last_commit": "2023-03-11T14:06:42Z",
-            "open_issues": 12,
-            "owner": "martinbaillie",
-            "repo": "vaultsign",
-            "stars": 30,
-            "topics": [
-              "git",
-              "gpg",
-              "hashicorp",
-              "supplychain",
-              "vault"
-            ]
           },
           "first_seen": "2026-08-28T15:54:29.546Z"
         },
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:56:37.619Z",
+    "last_updated": "2026-11-30T14:54:20.065Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",

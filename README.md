@@ -24,16 +24,16 @@ Awesome tools around HashiCorp Vault
 
 # Ops
 
-* <https://github.com/spectralops/teller> ⭐ 3,238 | 🐛 53 | 🌐 Rust | 📅 2026-01-27 - secrets management tool for developers, integrate Vault with any other secret and key store
-* <https://github.com/starkandwayne/safe> ⭐ 422 | 🐛 19 | 🌐 Go | 📅 2024-02-16 - A Vault CLI.
+* <https://github.com/spectralops/teller> ⭐ 3,239 | 🐛 53 | 🌐 Rust | 📅 2026-01-27 - secrets management tool for developers, integrate Vault with any other secret and key store
+* <https://github.com/starkandwayne/safe> ⭐ 421 | 🐛 19 | 🌐 Go | 📅 2024-02-16 - A Vault CLI.
 * <https://github.com/avantoss/vault-infra> ⭐ 228 | 🐛 1 | 🌐 HCL | 📅 2026-11-19 -  Packer and Terraform to create a fully automated and HA Vault deployment.
 * <https://github.com/seatgeek/hashi-helper> ⭐ 185 | 🐛 12 | 🌐 Go | 📅 2024-06-25 - A tool meant to enable Disaster Recovery and Configuration Management for Consul and Vault clusters, by exposing configuration via a simple to use and share hcl format.
 * <https://github.com/jaxxstorm/hookpick> ⚠️ Archived - A tool to manage some operational concepts of Hashicorp Vault.
 * <https://github.com/jaxxstorm/unseal> ⚠️ Archived - **\[deprecated]** A command line tool to unseal multiple Hashicorp Vault servers quickly.
 * <https://github.com/bincyber/pkictl> ⭐ 59 | 🐛 0 | 🌐 Python | 📅 2019-11-19 - CLI tool for declaratively configuring and provisioning PKI secrets in HashiCorp Vault via Yaml.
 * <https://github.com/cloudwatt/vault-sync> ⭐ 31 | 🐛 3 | 🌐 Go | 📅 2017-09-19 - Vault-sync is a command line utilty for provisioning a Hashicorp's Vault from configuration files. Essentially it was written so we could source control our users, policies, backends and secrets, synchronize the vault against them and rebuild on-demand if required.
+* <https://github.com/martinbaillie/vaultsign> ⭐ 31 | 🐛 12 | 🌐 Rust | 📅 2023-03-11 - Sign and verify `git` commits and tags using Vault.
 * <https://github.com/UKHomeOffice/vaultctl> ⚠️ Archived - Vaultctl is a command line utilty for provisioning a Hashicorp's Vault from configuration files. Essentially it was written so we could source control our users, policies, backends and secrets, synchronize the vault against them and rebuild on-demand if required.
-* <https://github.com/martinbaillie/vaultsign> ⭐ 30 | 🐛 12 | 🌐 Rust | 📅 2023-03-11 - Sign and verify `git` commits and tags using Vault.
 * <https://github.com/hootsuite/vault-ctrl-tool> ⭐ 27 | 🐛 6 | 🌐 Go | 📅 2023-08-30 - Outsource authentication, secrets fetching, and lease management for services.
 * <https://github.com/paywithcurl/vault-update> ⭐ 5 | 🐛 1 | 🌐 Go | 📅 2018-02-15 - Tool for updating a single key in vaullt secret.
 * <https://gitlab.com/msvechla/vaultbot> - A certbot like tool to provision certificates from a Vault managed CA.
@@ -73,4 +73,4 @@ Awesome tools around HashiCorp Vault
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
