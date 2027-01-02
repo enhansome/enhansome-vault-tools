@@ -19,7 +19,7 @@
             "open_issues": 26,
             "owner": "Caiyeon",
             "repo": "goldfish",
-            "stars": 2125,
+            "stars": 2124,
             "topics": [
               "bulma-css",
               "go",
@@ -49,7 +49,7 @@
             "open_issues": 50,
             "owner": "djenriquez",
             "repo": "vault-ui",
-            "stars": 1309,
+            "stars": 1307,
             "topics": [
               "devops",
               "docker",
@@ -78,7 +78,7 @@
             "open_issues": 11,
             "owner": "adobe",
             "repo": "cryptr",
-            "stars": 506,
+            "stars": 505,
             "topics": [
               "gui",
               "hashicorp",
@@ -160,11 +160,11 @@
             "id": 223704264,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T13:02:29Z",
-            "open_issues": 9,
+            "last_commit": "2026-12-19T13:01:47Z",
+            "open_issues": 10,
             "owner": "martinbaillie",
             "repo": "vault-plugin-secrets-github",
-            "stars": 331,
+            "stars": 332,
             "topics": [
               "github",
               "github-apps",
@@ -366,7 +366,7 @@
             "open_issues": 53,
             "owner": "tellerops",
             "repo": "teller",
-            "stars": 3240,
+            "stars": 3243,
             "topics": [
               "aws",
               "hashicorp",
@@ -416,7 +416,7 @@
             "open_issues": 1,
             "owner": "avantoss",
             "repo": "vault-infra",
-            "stars": 228,
+            "stars": 226,
             "topics": []
           },
           "first_seen": "2026-08-28T15:54:29.546Z"
@@ -663,17 +663,17 @@
           "description": "Vaku is a CLI and Go API that extends the official Vault CLI and API with useful high-level functions such as the ability to copy, move, and search vault paths and folders.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "vaku extends the vault api & cli",
             "homepage": "https://seanlingren.com",
             "id": 130797787,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-23T17:31:32Z",
-            "open_issues": 1,
+            "last_commit": "2027-01-02T07:54:31Z",
+            "open_issues": 0,
             "owner": "lingrino",
             "repo": "vaku",
-            "stars": 162,
+            "stars": 160,
             "topics": [
               "cli",
               "go",
@@ -802,7 +802,7 @@
             "id": 204312226,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T02:54:17Z",
+            "last_commit": "2027-01-01T02:54:05Z",
             "open_issues": 16,
             "owner": "ricoberger",
             "repo": "vault-secrets-operator",
@@ -933,7 +933,7 @@
             "open_issues": 7,
             "owner": "uswitch",
             "repo": "vault-creds",
-            "stars": 84,
+            "stars": 85,
             "topics": [
               "kubernetes",
               "vault"
@@ -1071,11 +1071,11 @@
             "id": 83536896,
             "language": "Haskell",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-09-22T11:44:00Z",
+            "last_commit": "2026-12-28T12:03:18Z",
             "open_issues": 18,
             "owner": "channable",
             "repo": "vaultenv",
-            "stars": 465,
+            "stars": 463,
             "topics": [
               "gpbt"
             ]
@@ -1109,14 +1109,14 @@
           "description": "Vault Token Helper for macOS, Linux and Windows with support for secure token storage and multiple Vault instances",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "@Hashicorp Vault Token Helper for macOS, Linux and Windows with support for secure token storage and multiple Vault servers 🔐",
             "homepage": null,
             "id": 189745278,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2023-04-05T08:59:10Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-31T15:10:16Z",
+            "open_issues": 18,
             "owner": "joemiller",
             "repo": "vault-token-helper",
             "stars": 118,
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T03:26:36.741Z",
+    "last_updated": "2027-01-02T11:05:19.913Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools around HashiCorp Vault",
@@ -1181,7 +1181,7 @@
       "open_issues": 2,
       "owner": "gites",
       "repo": "awesome-vault-tools",
-      "stars": 316,
+      "stars": 318,
       "topics": [
         "awesome",
         "awesome-list",
